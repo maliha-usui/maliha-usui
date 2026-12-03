@@ -16,7 +16,7 @@ I build ML systems end to end, from data and models to deployment on real hardwa
 ## 🔧 Industry Experience (Pi Photonics)
 
 - **AI Wave-Tracking Light System**: Designed the full system and algorithm. Wave-detection model trained on a custom dataset; camera-to-light calibration algorithm; real-time control from Jetson to STM32 firmware over DMX512; custom PCB
-- **Crane Safety Monitoring**: Real-time AI detection of workers under moving cranes on NVIDIA Jetson, with projected light rings marking the danger zone
+- **Industrial Safety AI**: Real-time AI detection of workers in hazardous zones on NVIDIA Jetson, with projected light marking the danger area
 - **Embedded Systems**: STM32 firmware, control electronics and PCB design for AI-driven products
 
 *Combining deep learning research with hands-on deployment on real hardware.*
