@@ -1,45 +1,46 @@
 # Hi, I'm Maliha 👋
 
 🎓 **PhD in Informatics** (Shizuoka University, 2024)  
-🔬 **Research Focus**: NLP • Multimodal ML • Vision-Language Models • Explainable AI  
+🔬 **Focus**: Applied ML • Computer Vision • NLP • Explainable AI • Manufacturing Data  
 📍 **Currently**: Product Development Engineer at Pi Photonics, Japan  
 
-## 🚀 Recent Research
+I build ML systems end to end, from data and models to deployment on real hardware, and I care about results that are honestly validated and explainable.
 
-- **Cross-Lingual Vision-Language Models**: Evaluating CLIP's performance on Japanese vs English memes ([repo](https://github.com/maliha-usui/cross-lingual-clip-memes))
-- **Dual-Rationale Attention Mechanisms**: Novel architecture for sarcasm-aware hate speech detection
-- **Industrial AI**: OAK-D camera-based safety monitoring systems
+## 🚀 Featured Projects
 
-  ## 🔧 Industry Experience
+- **Semiconductor Yield Prediction**: Predicting wafer failures from real fab sensor data (UCI SECOM). SQL analysis, data cleaning, imbalanced classification, 10-fold cross-validation and explainability ([repo](https://github.com/maliha-usui/secom-yield-prediction))
+- **Cross-Lingual Vision-Language Models**: Evaluating CLIP on Japanese vs English memes ([repo](https://github.com/maliha-usui/cross-lingual-clip-memes))
+- **Sarcasm Explanation Dataset**: Multi-perspective sarcasm explanation dataset with human-written rationales ([repo](https://github.com/maliha-usui/sarcasm-explain-5k))
+- **Dual-Rationale Attention**: Architecture for sarcasm-aware hate speech detection (published in *Applied Sciences*)
 
-Currently developing AI systems for industrial applications:
-- **Edge AI for Safety Monitoring**: Camera-based crane detection/ wave detection/ human detection on embedded platforms
-- **Real-time Video Analysis**: Feature extraction and object detection on STM32 microcontrollers
-- **Firmware Development**: Implementing ML inference pipelines on resource-constrained devices
+## 🔧 Industry Experience (Pi Photonics)
 
-*Combining research expertise in deep learning with hands-on embedded systems deployment.*
+- **AI Wave-Tracking Light System**: Designed the full system and algorithm. Wave-detection model trained on a custom dataset; camera-to-light calibration algorithm; real-time control from Jetson to STM32 firmware over DMX512; custom PCB
+- **Crane Safety Monitoring**: Real-time AI detection of workers under moving cranes on NVIDIA Jetson, with projected light rings marking the danger zone
+- **Embedded Systems**: STM32 firmware, control electronics and PCB design for AI-driven products
+
+*Combining deep learning research with hands-on deployment on real hardware.*
 
 ## 📄 Publications
 
 1. **Mamun, M.B.**, Tsunakawa, T., Nishida, M., Nishimura, M. (2024). "Hate Speech Detection by Using Rationales for Judging Sarcasm." *Applied Sciences*, 14(11), 4898.
+2. **Mamun, M.B.** (2025). "Sarcasm-Aware Hate Speech Detection Using Rationales." *Journal of the Japanese Society for Artificial Intelligence*, 40(1), 1058-1059. *(Dissertation summary)*
 
-2. **Mamun, M.B.** (2025). "Sarcasm-Aware Hate Speech Detection Using Rationales." *Journal of the Japanese Society for Artificial Intelligence*, 40(1), 1058-1059.
+## 💻 Technical Skills
 
-## 💻 Technical Expertise
+**Machine Learning & Data Science**: Python • pandas • scikit-learn • SQL (SQLite) • Class-imbalance handling • Cross-validation • Model explainability
 
-**Deep Learning & NLP**: PyTorch • Transformers (BERT, RoBERTa, DeBERTa, CLIP) • Attention Mechanisms • Multi-task Learning • Vision-Language Pre-training
+**Deep Learning & NLP**: PyTorch • TensorFlow • Hugging Face Transformers (BERT, RoBERTa, DeBERTa) • Attention mechanisms
 
-**Computer Vision & Edge AI**: OpenCV • OAK-D Depth Cameras • Real-time Object Detection • Video Processing • Embedded Inference
+**Computer Vision & Multimodal**: OpenCV • CLIP • Object detection • OAK-D depth cameras • NVIDIA Jetson
 
-**Embedded Systems**: STM32 • Raspberry Pi • Firmware Development • Real-time Feature Extraction • Industrial Safety Applications
-
-**Tools & Frameworks**: Hugging Face Transformers • scikit-learn • TensorFlow • C++ • Python
+**Embedded Systems**: STM32 • C/C++ • Firmware development • DMX512 • PCB design (Altium)
 
 ## 🔗 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](www.linkedin.com/in/maliha-binte-mamun-8a5708161)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maliha-binte-mamun-8a5708161)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:bintemaliha19@gmail.com)
 
 ---
 
-💡 *Note: My current industry work at Pi Photonics is maintained on the company's private GitLab server. This GitHub showcases my independent research in multimodal ML and NLP.*
+💡 *My industry work at Pi Photonics is kept on the company's private GitLab server. This GitHub shows my independent research and projects.*
